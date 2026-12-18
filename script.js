@@ -229,4 +229,4 @@ async function toggleTask(id) {
 }
 
 // Ensure HTML loads completely before running scripts
-window.onload = fetchTasks;
+window.onload = fetchTasks;// second update
