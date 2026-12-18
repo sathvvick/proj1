@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Activity Manager</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container level-1">
+        <!-- Header -->
+        <div class="app-header">
+            <h2>📚 Activity Manager</h2>
+        </div>
+        
+        <!-- ============================== -->
+        <!-- DASHBOARD VIEW (HOME)          -->
+        <!-- ============================== -->
+        <div id="dashboard-view">
+            <!-- Level & XP Status Banner -->
+            <div id="levelDisplay" class="level-badge">Level 1: Novice Scholar (0 XP)</div>
+
+            <!-- Urgent Deadlines Box -->
+            <div id="remindersBox" class="reminders-box"></div>
+            
+            <h3 class="section-title">My Sections</h3>
+            <div class="category-grid">
+                <!-- Category Cards -->
+                <div class="category-card" onclick="openCategory('Study')">
+                    <div class="card-icon">📖</div>
+                    <h3>Study</h3>
+                    <p id="count-Study">0 Tasks</p>
+                </div>
+                <div class="category-card" onclick="openCategory('Project')">
+                    <div class="card-icon">🚀</div>
+                    <h3>Projects</h3>
+                    <p id="count-Project">0 Tasks</p>
+                </div>
+                <div class="category-card" onclick="openCategory('Extracurricular')">
+                    <div class="card-icon">🎨</div>
+                    <h3>Extracurricular</h3>
+                    <p id="count-Extracurricular">0 Tasks</p>
+                </div>
+                <div class="category-card" onclick="openCategory('Personal')">
+                    <div class="card-icon">🧘‍♂️</div>
+                    <h3>Personal</h3>
+                    <p id="count-Personal">0 Tasks</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================== -->
+        <!-- CATEGORY VIEW (INSIDE A FOLDER)-->
+        <!-- ============================== -->
+        <div id="category-view" style="display: none;">
+            <button class="back-btn" onclick="goHome()">⬅ Back to Dashboard</button>
+            
+            <h2 id="categoryTitle" class="category-title-header">Category Name</h2>
+            
+            <div class="form-group">
+                <input type="text" id="taskName" placeholder="What do you need to do?">
+                <input type="date" id="taskDeadline" title="Set Deadline">
+                <button onclick="addTask(event)">Add</button>
+            </div>
+
+            <div id="taskList"></div>
+        </div>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

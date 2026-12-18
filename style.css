@@ -1,0 +1,197 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #e2e8f0;
+    margin: 0;
+    padding: 40px 20px;
+    color: #2d3748;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    min-height: 500px;
+    transition: background 0.5s ease;
+}
+
+/* Level & XP Banner Styling */
+.level-badge {
+    background: linear-gradient(135deg, #3182ce, #2b6cb0);
+    color: white;
+    padding: 14px 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+}
+
+.app-header h2 {
+    text-align: center;
+    color: #2b6cb0;
+    margin-top: 0;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #edf2f7;
+    padding-bottom: 15px;
+}
+
+.section-title {
+    color: #4a5568;
+    margin-bottom: 15px;
+}
+
+/* Dashboard Grid */
+.category-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.category-card {
+    background: #f7fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.05);
+    border-color: #4299e1;
+}
+
+.card-icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.category-card h3 {
+    margin: 0 0 5px 0;
+    color: #2d3748;
+    font-size: 18px;
+}
+
+.category-card p {
+    margin: 0;
+    color: #718096;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Back Button */
+.back-btn {
+    background: transparent;
+    color: #4a5568;
+    border: 1px solid #cbd5e0;
+    padding: 8px 15px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.back-btn:hover {
+    background: #edf2f7;
+}
+
+.category-title-header {
+    margin-top: 0;
+    color: #2b6cb0;
+}
+
+/* Reminders Box */
+.reminders-box {
+    background: #fffaf0;
+    border-left: 6px solid #dd6b20;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    display: none; 
+}
+
+.reminders-box h3 { margin: 0 0 10px 0; color: #dd6b20; font-size: 16px; }
+.reminder-item { color: #c05621; font-size: 14px; font-weight: 600; margin-bottom: 5px; }
+
+/* Forms & Tasks */
+.form-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input, button {
+    padding: 12px;
+    border: 1px solid #cbd5e0;
+    border-radius: 8px;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+input[type="text"] { flex: 2; }
+input[type="date"] { flex: 1; }
+
+button {
+    background: #4299e1;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+button:hover { background: #3182ce; }
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f7fafc;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 6px solid #4299e1;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.task.completed {
+    border-left-color: #48bb78;
+    opacity: 0.6;
+}
+.task.completed .task-name { text-decoration: line-through; color: #a0aec0; }
+
+.task-info { display: flex; flex-direction: column; }
+.task-name { font-weight: 600; cursor: pointer; font-size: 16px; }
+
+.task-dates {
+    font-size: 11px;
+    margin-top: 8px;
+    display: flex;
+    gap: 10px;
+}
+
+.date-badge {
+    background: #edf2f7;
+    color: #4a5568;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+.date-badge.urgent { background: #fed7d7; color: #c53030; }
+
+.delete-btn { background: #f56565; padding: 8px 12px; font-size: 13px; }
+.delete-btn:hover { background: #e53e3e; }
+
+/* 10 Progressive Level Background Themes */
+.container.level-1  { background: linear-gradient(135deg, #ffffff, #f7fafc); }
+.container.level-2  { background: linear-gradient(135deg, #f0fdf4, #dcfce7); }
+.container.level-3  { background: linear-gradient(135deg, #ecfdf5, #ccfbf1); }
+.container.level-4  { background: linear-gradient(135deg, #eff6ff, #dbeafe); }
+.container.level-5  { background: linear-gradient(135deg, #e0f2fe, #bae6fd); }
+.container.level-6  { background: linear-gradient(135deg, #f5f3ff, #ede9fe); }
+.container.level-7  { background: linear-gradient(135deg, #fae8ff, #f5d0fe); }
+.container.level-8  { background: linear-gradient(135deg, #fef9c3, #fef08a); }
+.container.level-9  { background: linear-gradient(135deg, #ffedd5, #fed7aa); }
+.container.level-10 { background: linear-gradient(135deg, #fee2e2, #fecaca); border: 3px solid #e53e3e; }
